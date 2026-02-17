@@ -1,3 +1,6 @@
+# SystemDesign
+
+
 This project is a simple Java application that simulates a Recurring Deposit (RD) account system for a bank.
 It allows users (or test cases) to enter details such as principal amount, tenure, age, and gender, and then calculates the maturity amount using the RD formula.
 
